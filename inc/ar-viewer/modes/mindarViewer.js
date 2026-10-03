@@ -97,6 +97,9 @@ export async function createMindarViewer({
         camera,
         renderer,
         scene,
+        unmute() {
+            if (video) video.muted = false;
+        },
         async start() {
             if (running) return;
 

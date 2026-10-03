@@ -40,6 +40,7 @@ startButton.addEventListener('click', async () => {
     if (!engine) return;
 
     startButton.disabled = true;
+    engine.unmute();
     try {
         await engine.start();
         overlay.classList.add('hidden');
